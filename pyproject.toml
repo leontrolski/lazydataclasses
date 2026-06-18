@@ -18,10 +18,7 @@ build-backend = "uv_build"
 repository = "https://github.com/leontrolski/lazydataclasses"
 
 [dependency-groups]
-# Some version constraints are included to avoid inadvertent breakage when a
-# backwards-incompatible version is released.
 dev = [
-    # Testing
     "pytest",
     "ruff",
     "mypy",
